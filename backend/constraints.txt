@@ -14,7 +14,7 @@
 # Then regenerate the production pins too, or CI will reject the pair:
 #   python backend/tools/regen_constraints.py
 
-PyJWT==2.13.0
+PyJWT==2.15.1
 PyYAML==6.0.3
 Pygments==2.21.0
 SQLAlchemy==2.0.52
@@ -23,7 +23,7 @@ annotated-doc==0.0.5
 annotated-types==0.8.0
 anyio==4.15.1
 ast_serialize==0.11.1
-certifi==2026.7.22
+certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.1
 click==8.5.0
@@ -45,7 +45,7 @@ mypy_extensions==1.1.0
 openpyxl==3.1.5
 packaging==26.3
 pathspec==1.1.1
-pillow==12.3.0
+pillow==13.0.0
 pluggy==1.6.0
 pycparser==3.0
 pydantic-settings==2.15.0
