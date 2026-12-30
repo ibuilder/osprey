@@ -526,7 +526,11 @@ jobs:
         run: |
           python -m pip install --upgrade pip setuptools wheel pip-audit
           pip install -c constraints.txt -c constraints-prod.txt -e ".[prod,ai,push,otel]"
-          pip-audit --progress-spinner off
+          # CVE-2026-137940 (pillow), excepted 2026-12-30: no fixed release exists as
+          # of 13.0.0. The crash needs an ImageMath divide or modulo on a crafted
+          # TIFF. Pillow is here only for reportlab, neither calls ImageMath, and
+          # Osprey never opens images. Delete this flag once Pillow ships a fix.
+          pip-audit --progress-spinner off --ignore-vuln CVE-2026-137940
 
       - name: npm audit (desktop)
         working-directory: clients/desktop
