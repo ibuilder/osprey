@@ -30,8 +30,8 @@ googleapis-common-protos==1.76.0
 grpcio==1.86.1
 hiredis==3.5.0
 http_ece==1.2.3
-httpcore2==2.18.2
-httpx2==2.18.2
+httpcore2==2.18.4
+httpx2==2.18.4
 jiter==0.21.0
 Mako==1.4.3
 MarkupSafe==3.0.4
