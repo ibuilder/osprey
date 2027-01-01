@@ -62,7 +62,7 @@ ruff==0.17.8
 sqlmodel==0.0.53
 starlette==1.11.2
 tenacity==9.2.1
-types-pyasn1==0.6.0.20260724
+types-pyasn1==0.6.0.20261226
 types-python-jose==3.5.0.20260408
 typing-inspection==0.4.5
 typing_extensions==4.16.0
