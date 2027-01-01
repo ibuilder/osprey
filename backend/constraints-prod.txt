@@ -35,7 +35,7 @@ httpx2==2.18.2
 jiter==0.21.0
 Mako==1.4.3
 MarkupSafe==3.0.4
-multidict==6.9.1
+multidict==7.3.0
 ollama==0.6.5
 openai==3.76.1
 opentelemetry-api==1.46.2
