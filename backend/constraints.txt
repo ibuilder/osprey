@@ -29,7 +29,7 @@ charset-normalizer==3.5.3
 click==8.5.1
 colorama==0.4.6
 coverage==7.18.1
-cryptography==50.0.1
+cryptography==51.0.1
 et_xmlfile==2.0.0
 fastapi==0.169.0
 greenlet==3.5.6
